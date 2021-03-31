@@ -7,7 +7,7 @@
 
 - 기획
 
-  - [Requirements]()
+  - [Requirements](https://github.com/codestates/what-happend-the-day-client/wiki/Requirements)
   - [DB schema]()
   - [Prototype]()
   - [Wireframe]()
