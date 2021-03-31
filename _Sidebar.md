@@ -1,4 +1,4 @@
-- [홈](https://github.com/codestates/Memory.log-Client/wiki)
+- [홈](https://github.com/codestates/what-happend-the-day-client/wiki)
 
 - 팀
 
