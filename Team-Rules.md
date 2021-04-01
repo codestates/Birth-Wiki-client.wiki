@@ -1,9 +1,9 @@
 ## Git Flow
 
 1. Code Review & merge 월/수/금
-2. Commit & Push (자기가 개발하는 것 로컬에 알아서 푸시하기)
-3. Pull Request - 꼭 팀원들과 코드리뷰 후 PR 진행할 것 ❗️❗️
-4. Merge
+2. Pull Request - 꼭 팀원들과 코드리뷰 후 PR 진행할 것 ❗️❗️
+3. Commit & Push (자기가 개발하는 것 로컬에 알아서 푸시하기)
+
 
 ## PR 및 Commit 형식
 
