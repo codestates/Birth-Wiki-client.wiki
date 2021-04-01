@@ -1,8 +1,14 @@
 ## Git Flow
+[local]
+git checkout -b feature - feature 브랜치에서 개발
+git checkout dev - dev로 이동
+git merge feature - dev에서 feature merge
+git push origin dev - dev에 업로드
 
-1. Code Review & merge 월/수/금
-2. Pull Request - 꼭 팀원들과 코드리뷰 후 PR 진행할 것 ❗️❗️
-3. Commit & Push (자기가 개발하는 것 로컬에 알아서 푸시하기)
+[code review]
+Pull Request - origin dev에서 codestates dev로 PR
+merge - codestates에서 merge
+git pull upstream dev - 코드 최신화
 
 
 ## PR 및 Commit 형식
