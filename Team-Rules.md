@@ -32,8 +32,17 @@
 ## Issue 형식
 
 - [그룹] 타입 / 내용
+
   *ex) `[client] feature / 작업환경 구성`*
+
   *ex) `[server] bugfix / API 호출 오류 수정`*
+
+## Branch 이름 형식
+
+- Front : 타입/#이슈번호/내용
+  *ex) `feature/#88/login`*
+- Back : 타입/#이슈번호/내용
+  *ex) `bugfix/#88/fix-API-bug`*
 
 <details style="box-sizing: border-box; display: block; margin-top: 0px; margin-bottom: 16px;"><summary style="box-sizing: border-box; display: list-item; cursor: pointer;">Issue Card 예시</summary></details>
 
