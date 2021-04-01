@@ -8,7 +8,7 @@
 - 기획
 
   - [Requirements](https://github.com/codestates/what-happend-the-day-client/wiki/Requirements)
-  - [DB schema]()
+  - [DB schema](https://github.com/codestates/Birth-Wiki-client/wiki/DB-schema)
   - [Prototype]()
   - [Wireframe]()
   - [UI Design]()
