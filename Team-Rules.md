@@ -1,14 +1,14 @@
 ## Git Flow
 [local]
-git checkout -b feature - feature 브랜치에서 개발
-git checkout dev - dev로 이동
-git merge feature - dev에서 feature merge
-git push origin dev - dev에 업로드
+ - git checkout -b feature - feature 브랜치에서 개발
+ - git checkout dev - dev로 이동
+ - git merge feature - dev에서 feature merge
+ - git push origin dev - dev에 업로드
 
 [code review]
-Pull Request - origin dev에서 codestates dev로 PR
-merge - codestates에서 merge
-git pull upstream dev - 코드 최신화
+ - Pull Request - origin dev에서 codestates dev로 PR
+ - merge - codestates에서 merge
+ - git pull upstream dev - 코드 최신화
 
 
 ## PR 및 Commit 형식
