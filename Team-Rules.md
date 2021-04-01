@@ -36,12 +36,6 @@
 
 <details style="box-sizing: border-box; display: block; margin-top: 0px; margin-bottom: 16px;"><summary style="box-sizing: border-box; display: list-item; cursor: pointer;">Issue Card 예시</summary></details>
 
-## Branch 이름 형식
-
-- Front : 타입/#이슈번호/내용
-  *ex) `feature/#88/login`*
-- Back : 타입/#이슈번호/내용
-  *ex) `bugfix/#88/fix-API-bug`*
 
 ## 변수 이름 규칙 - 카멜 케이스
 
