@@ -1,5 +1,5 @@
 ## Git Flow
-[local]
+[local](개인이 알아서 하기)
  - git checkout -b feature - feature 브랜치에서 개발
  - git checkout dev - dev로 이동
  - git merge feature - dev에서 feature merge
