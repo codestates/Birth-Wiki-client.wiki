@@ -8,7 +8,7 @@
 
   - [Requirements](https://github.com/codestates/what-happend-the-day-client/wiki/Requirements)
   - [DB schema](https://github.com/codestates/Birth-Wiki-client/wiki/DB-schema)
-  - [Wireframe]()
+  - [Wireframe](https://github.com/codestates/Birth-Wiki-client/wiki/Wireframe)
   - [API]()
   - [FlowChart](https://github.com/codestates/Birth-Wiki-client/wiki/Workflow)
 
