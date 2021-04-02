@@ -20,7 +20,8 @@
   *ex) `[server] / #88 / bugfix: server skeleton init`*
 - 기타 수정 : [그룹] / edit: 설명
   *ex) `[client] edit: applicant list`*
-- 참고글
+- Commit Message
+  - [링크](https://blog.ull.im/engineering/2019/03/10/logs-on-git.html) **-  참조하여 커밋 메세지 작성**
   - 제목과 본문을 한 줄 띄워 분리하기
   - 제목은 영문 기준 50자 이내로
   - 제목 첫글자를 대문자로
