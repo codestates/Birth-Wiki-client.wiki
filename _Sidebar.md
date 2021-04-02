@@ -12,6 +12,9 @@
   - [API]()
   - [FlowChart](https://github.com/codestates/Birth-Wiki-client/wiki/Workflow)
 
-- [학습]()
-
+- [학습]
+  - 김재우
+  - 마상희
+  - 이창민
+  - 장요한
   
