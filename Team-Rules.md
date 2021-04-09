@@ -33,9 +33,7 @@
 ## Issue 형식
 
 - [그룹] 타입 / 내용
-
   *ex) `[client] feature / 작업환경 구성`*
-
   *ex) `[server] bugfix / API 호출 오류 수정`*
 
 ## Branch 이름 형식
@@ -65,7 +63,7 @@
 
 ## Lint
 
-- ~~ESLint & Prettier, Airbnb Style~~ 보류
+- ESLint & Prettier, Airbnb Style
 - [참고링크 1](https://velog.io/@_jouz_ryul/ESLint-Prettier-Airbnb-Style-Guide로-설정하기)
 - [참고링크 2](https://velog.io/@cookncoding/ESLint-Prettier-Airbnb-Style-Guide로-프로젝트-세팅하기)
 
