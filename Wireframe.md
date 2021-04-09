@@ -16,7 +16,7 @@
 ## 메인페이지 나의 기록 카드 생성
 ![Birth Wiki - 나의 기록 카드 만들기](https://user-images.githubusercontent.com/70802487/114119967-986cb480-9926-11eb-8648-4c42cd06f4df.jpg)
 
-## 메인페이지 내가 찜한 카드 목록
+## 내가 찜한 카드 목록 (Favorite Page)
 ![Birth Wiki - 내가 찜한 카드 목록](https://user-images.githubusercontent.com/8604840/114133937-d1fee900-9941-11eb-8d79-ee9e88fd9771.png)
 
 ## 사이드바(로그인전)
