@@ -17,7 +17,7 @@
 ![Birth Wiki - 나의 기록 카드 만들기](https://user-images.githubusercontent.com/70802487/114119967-986cb480-9926-11eb-8648-4c42cd06f4df.jpg)
 
 ## 메인페이지 내가 찜한 카드 목록
-![Birth Wiki - 내가 찜한 카드 목록](https://user-images.githubusercontent.com/70802487/114119974-9c003b80-9926-11eb-856a-a0291f707047.jpg)
+![Birth Wiki - 내가 찜한 카드 목록](https://user-images.githubusercontent.com/8604840/114133937-d1fee900-9941-11eb-8d79-ee9e88fd9771.png)
 
 ## 사이드바(로그인전)
 ![Birth Wiki - 로그인 전 사이드 바(첫 페이지용)](https://user-images.githubusercontent.com/70802487/114120144-e84b7b80-9926-11eb-8097-366aae5e6d7b.jpg)
