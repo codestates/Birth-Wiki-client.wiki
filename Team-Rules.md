@@ -31,19 +31,54 @@
   - 본문은 어떻게보다 무엇을, 왜에 맞춰 작성하기
 
 ## Issue 형식
+- [그룹] 타입 / [컴포넌트] / 내용  
+  _ex) `[client] feature / MainPage /  작업환경 구성`_  
+  _ex) `[server] bugfix / API 호출 오류 수정`_
+<details>
+<summary>Issue Card 예시</summary>
 
-- [그룹] 타입 / 내용
-  *ex) `[client] feature / 작업환경 구성`*
-  *ex) `[server] bugfix / API 호출 오류 수정`*
+```
+---
+name: Task card
+about: Task card
+title: ''
+labels: ''
+assignees: ''
+
+---
+
+### ISSUE
+- Group:  `client`, `server`, `sr`
+- Type: `bug`, `feature`, `delete`
+- Detail: fix actions from client redux
+
+### TODO
+1. [ ] Job1
+2. [ ] Job2
+3. [ ] Job3
+
+### Estimated time
+> Pick one
+### `0.5h`
+### `1h`
+### `1.5h`
+### `2h`
+### `2.5h`
+### `3h`
+
+### Labels
+- Estimated time: `E: 1h`
+- Group : `client`, `server`
+- Sprint: `Sprint__NUMBER__`
+- Urgency: `High`, `Middle`, `Low`
+```
+</details>
 
 ## Branch 이름 형식
-
-- Front : 타입/#이슈번호/내용
-  *ex) `feature/#88/login`*
-- Back : 타입/#이슈번호/내용
-  *ex) `bugfix/#88/fix-API-bug`*
-
-<details style="box-sizing: border-box; display: block; margin-top: 0px; margin-bottom: 16px;"><summary style="box-sizing: border-box; display: list-item; cursor: pointer;">Issue Card 예시</summary></details>
+- Front : 타입/#이슈번호/내용  
+  _ex) `feature/#88/login`_
+- Back : 타입/#이슈번호/내용   
+  _ex) `bugfix/#88/fix-API-bug`_
 
 
 ## 변수 이름 규칙 - 카멜 케이스
