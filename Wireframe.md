@@ -1,5 +1,5 @@
 
-[Miro](https://miro.com/app/board/o9J_lMAgCqk=/)
+[Miro에서 보기](https://miro.com/app/board/o9J_lMAgCqk=/)
 
 
 
