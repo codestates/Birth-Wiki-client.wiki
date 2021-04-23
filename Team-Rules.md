@@ -1,15 +1,15 @@
 ## Git Flow
 ### local
- - git checkout -b feature - feature 브랜치에서 개발
- - git add, git commit - feature 브랜치에서 add & commit ([링크 참조하여 커밋 메시지 작성](https://blog.ull.im/engineering/2019/03/10/logs-on-git.html))
- - git checkout dev - commit 후 dev로 이동
- - git merge feature - dev에서 feature merge
- - git push origin dev - dev에 업로드
+ - `git checkout -b feature` - feature 브랜치에서 개발
+ - `git add`, `git commit` - feature 브랜치에서 add & commit ([링크 참조하여 커밋 메시지 작성](https://blog.ull.im/engineering/2019/03/10/logs-on-git.html))
+ - `git checkout dev` - commit 후 dev로 이동
+ - `git merge feature` - dev에서 feature merge
+ - `git push origin dev` - dev에 업로드
 
 ### code review
- - Pull Request - origin dev에서 codestates dev로 PR
- - merge - codestates에서 merge
- - git pull upstream dev - 코드 최신화
+ - `Pull Request` - origin dev에서 codestates dev로 PR
+ - `merge` - codestates에서 merge
+ - `git pull upstream dev` - 코드 최신화
 
 
 ## PR 및 Commit 형식
