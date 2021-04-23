@@ -1,5 +1,4 @@
-## [DB Diagram](https://dbdiagram.io/d/60656051ecb54e10c33e3cd3)
+### [DB Diagram에서 보기](https://dbdiagram.io/d/6073f118b6aeb3052d8f9e98)
 
+![Copy of Birth-WIki](https://user-images.githubusercontent.com/8604840/115821798-6d15b980-a43e-11eb-88f5-6621de600fad.png)
 
-
-![Project_schema](https://user-images.githubusercontent.com/70802487/113309110-c60f9780-9341-11eb-8d3e-1634e9f61f93.PNG)
