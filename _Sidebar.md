@@ -3,6 +3,7 @@
 - 팀
 
   - [Team Rule](https://github.com/codestates/Birth-Wiki-client/wiki/Team-Rules)
+  - [Work Log](https://github.com/codestates/Birth-Wiki-client/wiki/Work_log)
 
 - 기획
 
