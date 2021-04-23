@@ -10,7 +10,7 @@
   - [Requirements](https://github.com/codestates/what-happend-the-day-client/wiki/Requirements)
   - [DB schema](https://github.com/codestates/Birth-Wiki-client/wiki/DB-schema)
   - [Wireframe](https://github.com/codestates/Birth-Wiki-client/wiki/Wireframe)
-  - [API](https://ckdals5815.gitbook.io/birthwiki/)
+  - [API](https://github.com/codestates/Birth-Wiki-client/wiki/API)
   - [FlowChart](https://github.com/codestates/Birth-Wiki-client/wiki/Workflow)
 
 - 학습
