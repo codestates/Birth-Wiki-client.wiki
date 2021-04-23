@@ -1,6 +1,6 @@
-# Front
+## Front
 
-## 김재우
+### 김재우
 - Role: Team Leader
 - Position: Front-End
 - Stack: `JavaScript` `Typescript` `React` `React-Hooks` `Redux` `Styled-Components` `AWS`
@@ -26,12 +26,12 @@
 
 </details>
  
-## 장요한
+### 장요한
 - Role: Team Member
 - Position: Front-End
 - Stack: `JavaScript` `Typescript` `React` `React-Hooks` `Redux` `Styled-Components` `AWS`
 
-## 마상희
+### 마상희
 - Role: Team Member
 - Position: Front-End
 - Stack: `JavaScript` `Typescript` `React` `React-Hooks` `Redux` `Styled-Components` `AWS`
@@ -40,7 +40,7 @@
 </details>
 
 # Back
-## 이창민
+### 이창민
 - Role: Team Member
 - Position: Back-End
 - Stack: `JavaScript` `Typescript` `React` `React-Hooks` `Redux` `Styled-Components` `AWS`
