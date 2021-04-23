@@ -26,26 +26,30 @@
 
 </details>
  
-
 ## 장요한
 - Role: Team Member
 - Position: Front-End
 - Stack: `JavaScript` `Typescript` `React` `React-Hooks` `Redux` `Styled-Components` `AWS`
 
 ## 마상희
-- 프로젝트 생성
-  - 태그 부분은 구현X (tag 컴포넌트와 조립할 예정)
-    `<div>tag</div>`로 하드코딩
-- 프로젝트 리스트
-  - 스프린트에 있는 fakedata 활용
-  - map으로 다 뿌려지는지 검사
-- 프로젝트 세부 페이지 + 참가 신청
+- Role: Team Member
+- Position: Front-End
+- Stack: `JavaScript` `Typescript` `React` `React-Hooks` `Redux` `Styled-Components` `AWS`
+<details>
+<summary>Works</summary>
+</details>
 
 # Back
 ## 이창민
+- Role: Team Member
+- Position: Front-End
+- Stack: `JavaScript` `Typescript` `React` `React-Hooks` `Redux` `Styled-Components` `AWS`
+<details>
+<summary>Works</summary>
 - 서버 사이드 All
 - 스키마 및 데이터베이스 설계 (+ 팀원)
 - 컨트롤러 구성 및 API 문서 작성 (유저 CRUD, 신규카드 CRUD, 좋아요/취소, 날짜 조회)
 - 소셜 로그인 (구글, 네이버, 카카오)
 - 자체 로그인 (JWT)
 - 데이터 수집 (API 및 스크래핑)
+</details>
