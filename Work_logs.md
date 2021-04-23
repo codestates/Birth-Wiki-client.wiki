@@ -30,6 +30,18 @@
 - Role: Team Member
 - Position: Front-End
 - Stack: `JavaScript` `Typescript` `React` `React-Hooks` `Redux` `Styled-Components` `AWS`
+<details>
+<summary>Works</summary>
+
+1. 공통(SR)  
+    - 프로젝트 기획 및 아웃라인 / 프로토타입 설계
+    - Flow Chart 작성
+    - 초기 개발 환경 세팅
+2. 마이페이지  
+    - 마이페이지 레이아웃 및 디자인 기획
+    - Masonry 레이아웃 구현 : 이미지 크기 / 텍스트 길이에 따라 이미지 사이즈 유동적으로 조절
+    - 무한 스크롤 구현 : 전체 데이터 크기에 따라 한 페이지에 노출할 콘텐츠 계산
+</details>
 
 ### 마상희
 - Role: Team Member
@@ -46,6 +58,7 @@
 - Stack: `JavaScript` `Typescript` `React` `React-Hooks` `Redux` `Styled-Components` `AWS`
 <details>
 <summary>Works</summary>
+
 - 서버 사이드 All  
 - 스키마 및 데이터베이스 설계 (+ 팀원)  
 - 컨트롤러 구성 및 API 문서 작성 (유저 CRUD, 신규카드 CRUD, 좋아요/취소, 날짜 조회)  
