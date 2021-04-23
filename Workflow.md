@@ -1,4 +1,4 @@
-[Miro](https://miro.com/app/board/o9J_lMAgCqk=/)
+### [Miro에서 보기](https://miro.com/app/board/o9J_lMAgCqk=/)
 
 
 ![Birth Wiki - Flow_메인 페이지](https://user-images.githubusercontent.com/70802487/113310032-ba70a080-9342-11eb-9f43-e7ced52a3036.jpg)
