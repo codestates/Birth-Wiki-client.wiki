@@ -70,6 +70,17 @@
 - Stack: `JavaScript` `Typescript` `React` `React-Hooks` `Redux` `Styled-Components` `AWS`
 <details>
 <summary>Works</summary>
+
+1. launchPage
+    - Navbar
+    - Sidebar
+    - Footer
+2. 회원 가입 / 회원 로그인 / 소셜 로그인 / 유저 정보 수정하기
+    - 소셜 로그인 (구글, 네이버 , 카카오)
+3. 기록카드 카드 리스트 paging
+4. 로고 제작 & favicon 제작
+
+
 </details>
 
 ## Back
