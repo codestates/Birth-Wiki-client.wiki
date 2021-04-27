@@ -21,7 +21,7 @@
   - 본문은 어떻게보다 무엇을, 왜에 맞춰 작성하기
 
 ## Issue 형식
-- [그룹] 타입 / [컴포넌트] / 내용  
+- [그룹] 타입 / 컴포넌트 / 내용  
   _ex) `[client] feature / MainPage /  작업환경 구성`_  
   _ex) `[server] bugfix / API 호출 오류 수정`_
 <details>
