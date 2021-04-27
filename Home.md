@@ -1,4 +1,4 @@
-<img width="1001" alt="iShot2021-04-28 02 49 57" src="https://user-images.githubusercontent.com/8604840/116289866-d6deec00-a7cd-11eb-951b-dc4d3166cfe1.png">
+<img width="866" alt="iShot2021-04-28 03 01 16" src="https://user-images.githubusercontent.com/8604840/116290053-05f55d80-a7ce-11eb-8a9a-9b680a38777c.png">
 
 내 생일에 어떤 일이 있었는지 궁금하지 않으신가요?  
 [Birth Wiki](https://birthwiki.space)에서 확인할 수 있습니다. 
