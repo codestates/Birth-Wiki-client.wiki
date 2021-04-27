@@ -8,10 +8,10 @@
 - 기획
 
   - [Requirements](https://github.com/codestates/what-happend-the-day-client/wiki/Requirements)
-  - [DB schema](https://github.com/codestates/Birth-Wiki-client/wiki/DB-schema)
   - [Wireframe](https://github.com/codestates/Birth-Wiki-client/wiki/Wireframe)
-  - [API](https://github.com/codestates/Birth-Wiki-client/wiki/API)
   - [FlowChart](https://github.com/codestates/Birth-Wiki-client/wiki/Workflow)
+  - [DB schema](https://github.com/codestates/Birth-Wiki-client/wiki/DB-schema)
+  - [API](https://github.com/codestates/Birth-Wiki-client/wiki/API)
 
 - 학습
   - [김재우](https://github.com/codestates/Birth-Wiki-client/wiki/%EA%B9%80%EC%9E%AC%EC%9A%B0-%ED%95%99%EC%8A%B5)
