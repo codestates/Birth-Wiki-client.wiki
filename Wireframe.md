@@ -1,10 +1,10 @@
 
 ### [Miro에서 보기](https://miro.com/app/board/o9J_lMAgCqk=/)
 
+### 마이페이지 (Favorite Page)
+<img width="1295" alt="SR-Favorite-Page" src="https://user-images.githubusercontent.com/8604840/116271893-629b4d00-a7bb-11eb-86ac-13842cb33526.png">
 
-
-### 첫화면 페이지
-
+### 홈 화면
 ![Birth Wiki - 날짜 입력(첫 페이지)](https://user-images.githubusercontent.com/70802487/114119823-593e6380-9926-11eb-9b12-f0ae7227dc3e.jpg)
 
 ### 날짜 입력후 메인페이지
@@ -15,9 +15,6 @@
 
 ### 메인페이지 나의 기록 카드 생성
 ![Birth Wiki - 나의 기록 카드 만들기](https://user-images.githubusercontent.com/70802487/114119967-986cb480-9926-11eb-8648-4c42cd06f4df.jpg)
-
-### 내가 찜한 카드 목록 (Favorite Page)
-![Birth Wiki - 내가 찜한 카드 목록](https://user-images.githubusercontent.com/8604840/114133937-d1fee900-9941-11eb-8d79-ee9e88fd9771.png)
 
 ### 사이드바(로그인전)
 ![Birth Wiki - 로그인 전 사이드 바(첫 페이지용)](https://user-images.githubusercontent.com/70802487/114120144-e84b7b80-9926-11eb-8097-366aae5e6d7b.jpg)
