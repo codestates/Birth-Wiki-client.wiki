@@ -1,9 +1,8 @@
 - [홈](https://github.com/codestates/what-happend-the-day-client/wiki)
 
 - 팀
-
-  - [Team Rule](https://github.com/codestates/Birth-Wiki-client/wiki/Team-Rules)
   - [Work Logs](https://github.com/codestates/Birth-Wiki-client/wiki/Work-Logs)
+  - [Team Rule](https://github.com/codestates/Birth-Wiki-client/wiki/Team-Rules)
 
 - 기획
 
