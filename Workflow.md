@@ -1,4 +1,4 @@
-### [Miro에서 보기](https://miro.com/app/board/o9J_lMAgCqk=/)
+### 🔗 [Miro에서 보기](https://miro.com/app/board/o9J_lMAgCqk=/)
 
 ### FRONT
 ![Birth Wiki - Flowchart v2_Front](https://user-images.githubusercontent.com/8604840/116287926-ecebad00-a7cb-11eb-811c-b8361f8849a3.jpg)
