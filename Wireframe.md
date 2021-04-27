@@ -1,5 +1,5 @@
 
-### [Miro에서 보기](https://miro.com/app/board/o9J_lMAgCqk=/)
+### 🔗 [Miro에서 보기](https://miro.com/app/board/o9J_lMAgCqk=/)
 
 ### 마이페이지 (Favorite Page)
 <img width="1326" alt="SR-Favorite-Page" src="https://user-images.githubusercontent.com/8604840/116272406-d63d5a00-a7bb-11eb-8de3-c6810ef41bea.png">
