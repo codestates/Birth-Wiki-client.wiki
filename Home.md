@@ -1,4 +1,4 @@
-<img width="429" alt="logo" src="https://user-images.githubusercontent.com/8604840/115818693-448ac100-a438-11eb-9fa2-79430e64144f.png">  
+<img width="429" alt="logo" src="https://user-images.githubusercontent.com/70802487/116230045-24d5fe80-a792-11eb-8117-d366642a4add.png">  
 
 내 생일에 어떤 일이 있었는지 궁금하지 않으신가요?  
 [Birth Wiki](https://birthwiki.space)에서 확인할 수 있습니다. 
