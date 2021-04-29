@@ -75,15 +75,24 @@
 <details>
 <summary>Works</summary>
 
-1. launchPage
-    - Navbar
-    - Sidebar
-    - Footer
-2. 회원 가입 / 회원 로그인 / 소셜 로그인 / 유저 정보 수정하기
-    - 소셜 로그인 (구글, 네이버 , 카카오)
-3. 기록카드 카드 리스트 paging
-4. 로고 제작 & favicon 제작
-
+1. 공동작업 (SR)
+    - 아이디어 선정 및 선정된 아이템에 대한 개발 컨셉 설정
+    - Miro를 이용한 초기 WireFrame 작성
+    - Miro를 이용한 Flow chart 작성
+2. Client  시작페이지
+    - 로고 디자인
+    - Nav 바 기능 & 반응형 구현
+    - 기능 설명 페이지 구현
+    - Sidebar 화면 구현 & 반응형
+    - 로그인,  로그아웃
+        - 이메일 가입
+        - 소셜 가입 (구글, 카카오, 네이버)
+    - 회원 가입, 유저 정보 수정
+        - 프로필 이미지 업로드
+        - 유효성 검사
+    - Login 유지 기능 구현
+    - 기록 카드 리스트 페이징
+    - Footer 구현 & 반응형 구현
 
 </details>
 
