@@ -30,7 +30,7 @@
 ### 장요한
 - Role: Team Member
 - Position: Front-End
-- Stack: `JavaScript` `Typescript` `React` `React-Hooks` `Redux` `Styled-Components` `AWS`
+- Stack: `JavaScript` `Typescript` `React/Hooks` `Redux` `Styled-Components` `AWS`
 <details>
 <summary>Works</summary>
 
